@@ -1,5 +1,6 @@
 # 4. Případy užití (Use Cases) a scénáře – Spolubyt
 # UC-01: Nastavení domácnosti, pokojů a správa členů
+Přiřazeno cíli: UG1
 Use Case – pohled uživatele
 - Uživatel očekává, že bude mít na jednom místě přehled o nastavení bytu, pokojích a všech spolubydlících.
 - Uživatel očekává možnost zadat velikost jednotlivých pokojů v metrech čtverečních, aby se podle nich mohly spravedlivě rozdělovat společné náklady.
@@ -14,6 +15,7 @@ Scénář – pohled systému
 - Pokud uživatel uloží změny, systém přepočítá podíly jednotlivých členů podle celkové plochy a uloží nové nastavení.
 
  ## UC-02: Přidání nového výdaje a rozdělení nákladů
+Přiřazeno cíli: UG2
 
 Use Case – pohled uživatele
 - Uživatel očekává jednoduchý způsob, jak zadat nový společný výdaj, ať už se jedná o jednorázový nákup nebo pravidelnou platbu.
@@ -29,6 +31,7 @@ Scénář – pohled systému
 - Pokud uživatel výdaj uloží, systém zkontroluje vyplněné údaje, uloží záznam a aktualizuje finanční bilanci domácnosti.
 
 ## UC-03: Přehled, filtrování a řazení výdajů
+Přiřazeno cíli: UG3
 
 Use Case – pohled uživatele
 - Uživatel očekává přehledný seznam všech výdajů a plateb domácnosti seřazených podle data.
@@ -44,6 +47,7 @@ Scénář – pohled systému
 - Pokud uživatel zruší všechny filtry, systém zobrazí kompletní historii výdajů v původním pořadí podle data.
 
 ## UC-04: Detail výdaje a kontrola účtenky
+Přiřazeno cíli: UG4
 
 Use Case – pohled uživatele
 - Uživatel očekává, že po otevření výdaje uvidí všechny jeho podrobnosti včetně rozdělení částky mezi jednotlivé spolubydlící.
@@ -61,6 +65,7 @@ Scénář – pohled systému
 - Pokud oprávněný uživatel požádá o odstranění výdaje, systém zobrazí potvrzovací dialog a po potvrzení výdaj odstraní a přepočítá finanční bilanci domácnosti.
 
 ## UC-05: Přehled financí a vzájemných dluhů
+Přiřazeno cíli: UG5
 
 Use Case – pohled uživatele
 - Uživatel očekává celkový přehled o financích domácnosti, včetně výdajů, dluhů a aktuálního stavu plateb.
@@ -76,6 +81,7 @@ Scénář – pohled systému
 - Pokud se přidá nový výdaj nebo se potvrdí platba, systém aktualizuje celkovou bilanci a přehled dluhů.
 
 ## UC-06: Vytvoření platebního předpisu a QR platby
+Přiřazeno cíli: UG6
 
 Use Case – pohled uživatele
 - Uživatel očekává, že bude moct jednoduše vytvořit QR kód pro zaplacení svého dluhu.
@@ -91,6 +97,7 @@ Scénář – pohled systému
 - Pokud uživatel zavře platební okno, systém zobrazí zpět přehled vzájemných dluhů.
 
 ## UC-07: Upomínky nezaplacených plateb
+Přiřazeno cíli: UG7
 
 Use Case – pohled uživatele
 - Uživatel očekává, že aplikace bude pomáhat s připomínáním nezaplacených dluhů bez nutnosti řešit vše osobně.
@@ -106,6 +113,7 @@ Scénář – pohled systému
 - Systém uloží čas poslední upomínky, aby bylo možné dohledat, kdy byla odeslána.
 
 UC-08: Potvrzení a kontrola přijatých plateb
+Přiřazeno cíli: UG8
 
 Use Case – pohled uživatele
 - Uživatel očekává jednoduchý způsob, jak potvrdit, že platba od spolubydlícího dorazila na účet.
@@ -121,6 +129,7 @@ Scénář – pohled systému
 - Systém odešle spolubydlícímu oznámení o potvrzení přijaté platby.
 
 UC-09: Zapisování a historie odečtů energií
+Přiřazeno cíli: UG9
 
 Use Case – pohled uživatele
 - Uživatel očekává jednoduchý způsob zapisování aktuálních stavů měřidel v bytě.
@@ -136,6 +145,7 @@ Scénář – pohled systému
 - Pokud uživatel uloží správný odečet, systém ho zapíše do historie, vypočítá spotřebu za dané období a aktualizuje přehledy.
 
 ## UC-10: Sledování spotřeby energií a odhad nedoplatků
+Přiřazeno cíli: UG10
 
 Use Case – pohled uživatele
 - Uživatel očekává grafický přehled spotřeby energií za jednotlivé měsíce a možnost porovnávat různé období.
@@ -150,6 +160,7 @@ Scénář – pohled systému
 - Pokud uživatel přepne médium, systém aktualizuje graf spotřeby pro zvolené médium.
 
 ## UC-11: Společný nákupní seznam a košík
+Přiřazeno cíli: UG11
 
 Use Case – pohled uživatele
 - Uživatel očekává společný nákupní seznam, do kterého mohou všichni spolubydlící přidávat věci, které v bytě chybí.
@@ -168,6 +179,7 @@ Use Case – pohled uživatele
 - Pokud uživatel zvolí vymazání celého košíku, systém zobrazí potvrzení a po jeho potvrzení všechny položky odstraní.
 
 ## UC-12: Úklidový rozvrh a výměna směn
+Přiřazeno cíli: UG12
 
 Use Case – pohled uživatele
 - Uživatel očekává spravedlivě rozdělený týdenní úklidový rozvrh pro čtyři hlavní části bytu – kuchyň, koupelnu, chodbu a odpadky.

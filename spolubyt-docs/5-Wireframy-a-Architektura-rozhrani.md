@@ -29,7 +29,7 @@ Rozložení jednotlivých částí
 - Informace o energiích: Zobrazení posledních odečtů, termínu dalšího odečtu a aktuálního čerpání záloh.
 - Oznámení: Informace o důležitých událostech, například blížících se platbách nebo potvrzeném úklidu.
 Návrh rozložení
-ASCII schéma původního dashboardu může zůstat zachováno, protože už samo o sobě slouží jako názorný návrh rozložení obrazovky.
+[obrazek: wireframe dashboardu]
 Informační hierarchie
 - Nejdůležitější: Celkové výdaje, dluhy spolubydlících, termín nájmu a tlačítko pro zadání nového výdaje.
 - Důležité: Seznam dluhů a posledních transakcí.

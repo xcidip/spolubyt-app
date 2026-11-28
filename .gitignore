@@ -20,3 +20,4 @@ src-tauri/target
 
 # Generated per-platform Tauri schemas
 src-tauri/gen/schemas/
+spolubyt-docs/ui_specifikace.pdf
