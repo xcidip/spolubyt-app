@@ -18,7 +18,7 @@ Právě z těchto důvodů vznikl nápad na aplikaci Spolubyt. Jejím hlavním c
 
 Evidence a rozdělování společných výdajů
 
-Aplikace umožní zadávat různé výdaje spojené s bydlením, například nájem, internet, elektřinu, vodu nebo společné nákupy. Tyto částky se následně automaticky rozdělí mezi jednotlivé spolubydlící. Uživatel si bude moct vybrat, jestli se náklady rozdělí rovným dílem, podle velikosti pokojů, nebo podle počtu dní, které jednotliví členové v bytě skutečně strávili.
+Aplikace umožní zadávat různé výdaje spojené s bydlením, například nájem, internet, elektřinu, vodu nebo společné nákupy. Tyto částky se následně automaticky rozdělí mezi jednotlivé spolubydlící. Uživatel si bude moct vybrat, jestli se náklady rozdělí rovným dílem, nebo podle velikosti pokojů.
 
 Vytváření českých QR plateb
 
@@ -32,9 +32,9 @@ Evidence spotřeby energií
 
 Součástí aplikace bude také možnost zapisovat stavy vodoměrů, elektroměrů a plynoměrů. Uživatelé tak budou mít historii spotřeby a budou moct porovnávat, kolik energií se spotřebovalo v jednotlivých měsících nebo letech. Na základě těchto údajů aplikace orientačně vypočítá, jestli domácnosti hrozí nedoplatek, nebo naopak přeplatek.
 
-Ukládání dokumentů a účtenek
+Přílohy účtenek a faktur
 
-Aplikace umožní ukládat důležité dokumenty na jednom místě. Půjde například o účtenky ze společných nákupů, faktury za energie nebo nájemní smlouvy. Díky tomu budou mít všichni členové domácnosti možnost kdykoliv nahlédnout do potřebných dokumentů a ověřit si jednotlivé výdaje.
+K jednotlivým výdajům bude možné přiložit doklad – účtenku ze společného nákupu, fakturu za energie nebo potvrzení o nájmu. Doklad bude uložen u daného výdaje (PDF, JPG nebo PNG) a všichni členové domácnosti si ho budou moct kdykoliv otevřít a ověřit si tak jednotlivé výdaje.
 
 Společný nákupní seznam
 
@@ -91,7 +91,7 @@ Vedlejší cílová skupina: Mladí pracující lidé ve věku přibližně 25�
 Spolubyt by se od ostatních podobných aplikací měl odlišovat hlavně tím, že bude zaměřený přímo na potřeby lidí žijících ve společném bytě.
 
 Přizpůsobení českému prostředí: Aplikace bude podporovat české QR platby ve formátu SPAYD a bude počítat také s běžným způsobem placení záloh za elektřinu, plyn a vodu.
-Různé možnosti rozdělování nákladů: Výdaje nebude nutné vždy rozdělovat rovným dílem. Bude možné zohlednit například velikost jednotlivých pokojů nebo dobu, po kterou byl konkrétní člověk v bytě. To se hodí například v případě studentů, kteří tráví část prázdnin mimo byt.
+Různé možnosti rozdělování nákladů: Výdaje nebude nutné vždy rozdělovat rovným dílem. Bude možné zohlednit například velikost jednotlivých pokojů, což se hodí u nájmu i dalších společných nákladů.
 Moderní technologie: Aplikace bude postavená na frameworku Tauri, který umožňuje vytvářet aplikace pro více platforem. Výhodou je především nižší náročnost na výkon počítače a spotřebu paměti oproti některým jiným řešením, například Electronu. Aplikace bude také počítat s možností používání bez internetu.
 
 4. Technické limitace
@@ -104,7 +104,7 @@ Hlavní část práce bude zaměřena na vytvoření klientské aplikace a její
 
 Použití testovacích dat místo skutečného backendu
 
-V rámci projektu nebude vytvářena plnohodnotná databáze ani produkční server. Místo toho bude aplikace pracovat s testovacím REST API, které bude simulovat běžnou komunikaci se serverem. K tomu bude možné využít například Mock Service Worker. Data se budou ukládat lokálně v zařízení pomocí LocalStorage nebo IndexedDB. Díky tomu bude možné aplikaci otestovat i bez vytváření složité serverové infrastruktury.
+V rámci projektu nebude vytvářena plnohodnotná databáze ani produkční server. Aplikace pracuje bez síťové komunikace – veškerá data se ukládají lokálně v zařízení pomocí LocalStorage. Díky tomu bude možné aplikaci otestovat i bez vytváření složité serverové infrastruktury.
 
 Bez přímého propojení s bankami
 

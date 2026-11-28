@@ -10,10 +10,10 @@ Aplikace je navržena primárně pro desktop, ale její rozložení by mělo bý
 Základní rozložení aplikace
 Většina obrazovek bude využívat stejné základní rozložení, aby se uživatel nemusel pokaždé orientovat v jiném prostředí.
 
-- Boční navigace: Obsahuje odkazy na hlavní části aplikace, jako je přehled, výdaje, vyrovnání, energie, košík, úklid a nastavení. Součástí je také profil uživatele a možnost odhlášení.
+- Boční navigace: Obsahuje odkazy na hlavní části aplikace, jako je přehled, výdaje, vyrovnání, energie, košík, úklid a nastavení. V dolní části je zobrazena verze prototypu.
 - Horní lišta: Zobrazuje název aplikace, aktuální byt, název otevřeného modulu a stav synchronizace. Je zde také možnost přepínat testovací uživatele a rychle přidat nový výdaj.
 - Hlavní obsah: Zabírá největší část obrazovky a mění se podle otevřeného modulu. Může obsahovat tabulky, formuláře, grafy, přehledové karty nebo seznamy.
-- Spodní lišta: Zobrazuje informace o verzi aplikace, stavu dat a případné synchronizaci.
+- Stav synchronizace: V horní liště je zobrazen stav ukládání dat (LocalStorage), verze prototypu je uvedena v boční navigaci.
 - Modální okna: Používají se například při přidávání výdajů, potvrzování plateb nebo úpravě údajů. Díky nim nemusí uživatel opouštět aktuální obrazovku.
 
 
@@ -46,7 +46,7 @@ Rozložení jednotlivých částí
 - Filtry: Výběr měsíce, kategorie, plátce a stavu platby.
 - Vyhledávání: Textové pole pro hledání konkrétního výdaje podle názvu.
 - Tabulka výdajů: Obsahuje datum, název, kategorii, plátce, celkovou částku, vlastní podíl, doklad, stav platby a možnost otevřít detail.
-- Paginace: Pokud je výdajů více, seznam bude rozdělen do několika stránek. Uživatel bude moct přecházet mezi nimi a nastavit počet zobrazených položek.
+- Seznam: Všechny vyfiltrované výdaje jsou zobrazeny najednou, bez stránkování.
 Návrh rozložení
 Tabulka bude umístěna v hlavní části obrazovky pod filtry. Jednotlivé sloupce budou zarovnány tak, aby se v nich dobře četly názvy i finanční částky. U každého výdaje bude dostupná možnost otevřít jeho detail.
 Informační hierarchie
@@ -84,7 +84,7 @@ Rozložení jednotlivých částí
 - Hlavička: Název formuláře „Zaevidovat nový výdaj domácnosti“ a tlačítko pro zavření.
 - Základní údaje: Pole pro název výdaje, částku, datum, kategorii a výběr plátce.
 - Přiložení dokladu: Oblast pro nahrání účtenky nebo faktury. Podporované formáty budou PDF, JPG a PNG. Po nahrání bude soubor zobrazen v seznamu s možností odebrání.
-- Rozdělení nákladů: Výběr způsobu rozpočítání mezi spolubydlící, například rovným dílem, podle velikosti pokoje nebo ručním zadáním částek.
+- Rozdělení nákladů: Výběr způsobu rozpočítání mezi spolubydlící, rovným dílem nebo podle velikosti pokoje.
 - Výběr členů: Seznam spolubydlících, kteří se budou na výdaji podílet.
 - Kontrola částek: Přehled jednotlivých podílů a kontrola, zda jejich součet odpovídá zadanému výdaji.
 - Spodní část formuláře: Tlačítko pro zrušení a hlavní tlačítko pro uložení výdaje.

@@ -399,7 +399,7 @@ UG2
 
 A03
 
-Výběr způsobu rozdělení výdaje: Zvolení možnosti rozdělení rovným dílem, podle výměry pokoje nebo podle počtu dní přítomnosti. Uživatel zároveň vybere osoby, kterých se výdaj týká.
+Výběr způsobu rozdělení výdaje: Zvolení možnosti rozdělení rovným dílem nebo podle výměry pokoje. Uživatel zároveň vybere osoby, kterých se výdaj týká.
 
 Formulář Nový výdaj (Modal)
 
@@ -487,7 +487,7 @@ UG8
 
 A14
 
-Změna období grafů energií: Výběr časového období, za které chce uživatel zobrazit spotřebu (6 měsíců, 1 rok nebo celá historie).
+Změna média v grafu energií: Výběr elektřiny, plynu nebo vody, za kterou chce uživatel zobrazit spotřebu.
 
 Energie a odečty
 
@@ -747,7 +747,7 @@ UG10: Sledování spotřeby energií
 
 V10 Grafy spotřeby a predikce
 
-A14 Přepínání časového období
+A14 Přepnutí média v grafu
 
 Uživatel může sledovat spotřebu a orientačně vyhodnotit budoucí vyúčtování.
 

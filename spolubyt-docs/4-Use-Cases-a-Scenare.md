@@ -4,13 +4,13 @@ Use Case – pohled uživatele
 - Uživatel očekává, že bude mít na jednom místě přehled o nastavení bytu, pokojích a všech spolubydlících.
 - Uživatel očekává možnost zadat velikost jednotlivých pokojů v metrech čtverečních, aby se podle nich mohly spravedlivě rozdělovat společné náklady.
 - Uživatel očekává, že se podíly jednotlivých členů automaticky upraví podle velikosti jejich pokojů a počtu lidí v domácnosti.
-- Uživatel očekává možnost přidat nového spolubydlícího nebo odebrat stávajícího, aniž by se ztratily starší platby a záznamy.
+- Uživatel očekává možnost pozvat nového spolubydlícího do domácnosti (v prototypu simulovaná pozvánka).
 - Uživatel požaduje možnost nastavit údaje o bankovním účtu správce a výši pravidelných záloh, které se budou používat při vytváření plateb.
 Scénář – pohled systému
 - Systém zobrazí přehled nastavení bytu, seznam spolubydlících, jejich pokoje a základní finanční údaje.
 - Systém umožní upravit název domácnosti, výši nájmu a bankovní údaje pro platby.
 - Systém umožní přiřadit jednotlivé členy k pokojům a zadat jejich plochu v m².
-- Pokud uživatel přidá nového člena nebo upraví pokoj, systém zkontroluje správnost e-mailu a ověří, že zadaná plocha není záporná.
+- Pokud uživatel upraví výměru pokoje, systém ověří, že zadaná plocha není záporná, a přepočítá podíly členů.
 - Pokud uživatel uloží změny, systém přepočítá podíly jednotlivých členů podle celkové plochy a uloží nové nastavení.
 
  ## UC-02: Přidání nového výdaje a rozdělení nákladů
@@ -20,11 +20,11 @@ Use Case – pohled uživatele
 - Uživatel očekává možnost přiložit účtenku nebo fakturu, aby bylo možné výdaj později dohledat.
 - Uživatel očekává, že se částka automaticky rozdělí mezi spolubydlící podle zvoleného způsobu výpočtu.
 - Uživatel očekává možnost vybrat, kteří členové se na konkrétním výdaji budou podílet.
-- Uživatel požaduje možnost zvolit způsob rozdělení nákladů, například rovným dílem, podle velikosti pokojů nebo zadáním vlastních částek, a určit osobu, která výdaj zaplatila.
+- Uživatel požaduje možnost zvolit způsob rozdělení nákladů, například rovným dílem nebo podle velikosti pokojů, a určit osobu, která výdaj zaplatila.
 Scénář – pohled systému
 - Systém zobrazí formulář pro zadání nového výdaje, ve kterém bude automaticky nastaveno aktuální datum a rozdělení částky rovným dílem.
 - Systém umožní zadat název výdaje, částku, kategorii, plátce a přiložit účtenku ve formátu PDF, JPG nebo PNG.
-- Systém nabídne možnosti rozdělení výdaje rovným dílem, podle plochy pokoje nebo ručním zadáním částek a umožní vybrat zúčastněné spolubydlící.
+- Systém nabídne možnosti rozdělení výdaje rovným dílem nebo podle plochy pokoje a umožní vybrat zúčastněné spolubydlící.
 - Pokud uživatel změní způsob rozdělení nebo počet zúčastněných osob, systém automaticky přepočítá jednotlivé částky a zkontroluje, zda jejich součet odpovídá celkovému výdaji.
 - Pokud uživatel výdaj uloží, systém zkontroluje vyplněné údaje, uloží záznam a aktualizuje finanční bilanci domácnosti.
 
@@ -43,7 +43,7 @@ Scénář – pohled systému
 - Pokud uživatel zvolí řazení podle data, částky nebo názvu, systém seřadí výdaje podle vybraného údaje vzestupně nebo sestupně.
 - Pokud uživatel zruší všechny filtry, systém zobrazí kompletní historii výdajů v původním pořadí podle data.
 
-## C-04: Detail výdaje a kontrola účtenky
+## UC-04: Detail výdaje a kontrola účtenky
 
 Use Case – pohled uživatele
 - Uživatel očekává, že po otevření výdaje uvidí všechny jeho podrobnosti včetně rozdělení částky mezi jednotlivé spolubydlící.
@@ -90,21 +90,20 @@ Scénář – pohled systému
 - Systém umožní zkopírovat jednotlivé platební údaje a zobrazí potvrzení o jejich zkopírování.
 - Pokud uživatel zavře platební okno, systém zobrazí zpět přehled vzájemných dluhů.
 
-#
-##UC-07: Upomínky nezaplacených plateb
+## UC-07: Upomínky nezaplacených plateb
 
 Use Case – pohled uživatele
 - Uživatel očekává, že aplikace bude pomáhat s připomínáním nezaplacených dluhů bez nutnosti řešit vše osobně.
 - Uživatel očekává, že upomínka bude obsahovat dlužnou částku, termín splatnosti a odkaz na možnost zaplacení.
 - Uživatel očekává přehled předchozích upomínek, aby se stejnému spolubydlícímu neposílaly zbytečně často.
 - Uživatel očekává, že upomínky budou dostupné pouze u plateb, které jsou skutečně po splatnosti.
-- Uživatel požaduje možnost zvolit, zda bude upomínka odeslána e-mailem nebo jako oznámení přímo v aplikaci, a následně vidět potvrzení o odeslání.
+- Uživatel požaduje možnost odeslat upomínku jediným kliknutím a následně vidět potvrzení o odeslání.
 Scénář – pohled systému
 - Systém vyhledá nezaplacené závazky, jejichž datum splatnosti již uplynulo, a nabídne možnost odeslat upomínku.
-- Systém zobrazí potvrzovací okno s výběrem způsobu odeslání a náhledem textu upomínky.
+- Systém odešle upomínku bez volby komunikačního kanálu a zobrazí potvrzení o odeslání.
 - Pokud uživatel potvrdí odeslání, systém odešle zprávu s dlužnou částkou, termínem splatnosti a odkazem na platební QR kód.
 - Systém uloží datum a čas odeslání upomínky a zobrazí tuto informaci u příslušného dluhu.
-- Systém po určitou dobu zablokuje opětovné odeslání upomínky, aby nedocházelo k příliš častému upozorňování.
+- Systém uloží čas poslední upomínky, aby bylo možné dohledat, kdy byla odeslána.
 
 UC-08: Potvrzení a kontrola přijatých plateb
 
@@ -128,11 +127,11 @@ Use Case – pohled uživatele
 - Uživatel očekává, že při zadávání nového odečtu uvidí i předchozí hodnotu, aby ji mohl snadno porovnat.
 - Uživatel očekává kontrolu zadaných hodnot, která pomůže odhalit překlepy nebo špatně zadané údaje.
 - Uživatel očekává uchování všech starších odečtů pro případnou kontrolu spotřeby nebo vyúčtování.
-- Uživatel požaduje možnost vybrat druh měřidla, zadat jeho stav a datum odečtu a případně přiložit fotografii.
+- Uživatel požaduje možnost vybrat druh měřidla, zadat jeho stav a datum odečtu.
 Scénář – pohled systému
 - Systém zobrazí přehled měřidel pro elektřinu, plyn, studenou a teplou vodu včetně posledního stavu a data odečtu.
 - Systém zobrazí formulář pro nový odečet a nabídne předchozí hodnotu vybraného měřidla.
-- Systém umožní zadat aktuální stav, datum odečtu a přiložit fotografii měřidla.
+- Systém umožní zadat aktuální stav a datum odečtu.
 - Pokud uživatel zadá nižší hodnotu než při předchozím odečtu, systém zobrazí upozornění a nedovolí záznam uložit.
 - Pokud uživatel uloží správný odečet, systém ho zapíše do historie, vypočítá spotřebu za dané období a aktualizuje přehledy.
 
@@ -142,14 +141,13 @@ Use Case – pohled uživatele
 - Uživatel očekává grafický přehled spotřeby energií za jednotlivé měsíce a možnost porovnávat různé období.
 - Uživatel očekává odhad ročních nákladů na energie a porovnání s pravidelnými zálohami.
 - Uživatel očekává upozornění, pokud aktuální spotřeba naznačuje, že na konci roku může vzniknout nedoplatek.
-- Uživatel očekává možnost exportovat přehled spotřeby pro vlastní potřebu nebo pro pronajímatele.
-- Uživatel požaduje možnost přepínat mezi zobrazením za posledních 6 měsíců, 12 měsíců a celou historii a exportovat data do PDF nebo CSV.
+- Uživatel očekává přehlednou historii odečtů, kterou si může sám zkontrolovat.
+- Uživatel požaduje možnost přepínat mezi zobrazením spotřeby pro jednotlivá média (elektřina, plyn, voda).
 Scénář – pohled systému
 - Systém zobrazí grafy spotřeby jednotlivých energií za vybrané období.
 - Systém zobrazí porovnání nastavených záloh se skutečnou spotřebou a odhad vývoje nákladů.
 - Pokud systém vyhodnotí, že spotřeba může vést k nedoplatku, zobrazí upozornění s odhadovanou částkou.
-- Pokud uživatel změní časové období, systém aktualizuje grafy a přepočítá průměrnou denní a měsíční spotřebu.
-- Pokud uživatel zvolí export, systém vytvoří soubor PDF nebo CSV s přehledem odečtů a spotřeby.
+- Pokud uživatel přepne médium, systém aktualizuje graf spotřeby pro zvolené médium.
 
 ## UC-11: Společný nákupní seznam a košík
 
