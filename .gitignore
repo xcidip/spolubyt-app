@@ -22,3 +22,4 @@ src-tauri/target
 src-tauri/gen/schemas/
 spolubyt-docs/ui_specifikace.pdf
 spolubyt-docs/presentation/*
+!spolubyt-docs/presentation/spolubyt-ui-specifikace-slides.md
