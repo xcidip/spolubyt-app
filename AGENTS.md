@@ -435,6 +435,7 @@ Project development skills are available in `.agents/skills/`:
 - [`spolubyt-ui`](.agents/skills/spolubyt-ui/SKILL.md): Vue pages, navigation, dialogs, responsive layout, and Czech copy.
 - [`spolubyt-testing`](.agents/skills/spolubyt-testing/SKILL.md): existing regression suite, targeted coverage, and auxiliary checks.
 - [`spolubyt-release`](.agents/skills/spolubyt-release/SKILL.md): synchronized version bumps and release preparation.
+- [`spolubyt-presentation`](.agents/skills/spolubyt-presentation/SKILL.md): build the UI-spec slide deck (PDF/PPTX/HTML) from source with Marp.
 
 `.agents/skills/lm-studio-qwen` and `.agents/skills/run-workflow` are optional developer tools, not prototype dependencies. Qwen prompts must be supplied through a file or stdin, never interpolated into shell commands; remote URLs require explicit `--allow-remote`.
 
