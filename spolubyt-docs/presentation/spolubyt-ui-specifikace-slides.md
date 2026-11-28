@@ -253,12 +253,12 @@ Nástroje dnes: Excel, Google tabulky, skupinový chat, poznámky → nepřehled
 
 # 7. Analýza úkolů — Task List (2/2)
 
-- **UG7 Správa plateb / upomínky:** T7.1–T7.5.
-- **UG8 Potvrzení plateb:** T8.1–T8.5.
-- **UG9 Odečty měřidel:** T9.1–T9.7.
-- **UG10 Spotřeba energií:** T10.1–T10.5.
-- **UG11 Nákupní košík:** T11.1–T11.6.
-- **UG12 Úklid a výměna směn:** T12.1–T12.6.
+- **UG7 Správa plateb / upomínky:** T7.1–T7.5 (dluhy po splatnosti, upomínka, historie).
+- **UG8 Potvrzení plateb:** T8.1–T8.5 (dialog, datum, poznámka, potvrzení).
+- **UG9 Odečty měřidel:** T9.1–T9.7 (výběr měřidla, stav, datum, validace).
+- **UG10 Spotřeba energií:** T10.1–T10.5 (grafy, zálohy, predikce, upozornění).
+- **UG11 Nákupní košík:** T11.1–T11.6 (položky, množství, převod, vymazání).
+- **UG12 Úklid a výměna směn:** T12.1–T12.6 (rozpis, potvrzení, žádost, schválení).
 
 ---
 
