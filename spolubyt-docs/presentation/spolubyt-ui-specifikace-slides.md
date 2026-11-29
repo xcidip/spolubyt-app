@@ -33,11 +33,11 @@ style: |
   section.persona h2 { font-size: 28px; margin-bottom: 10px; }
   section.persona p { margin: 6px 0; line-height: 1.35; }
   section.persona .lbl { color: #6ee7b7; font-weight: 700; }
-  section.uc { font-size: 17px; padding: 36px 48px; }
-  section.uc h2 { font-size: 25px; margin-bottom: 8px; }
+  section.uc { font-size: 20px; padding: 32px 48px; }
+  section.uc h2 { font-size: 27px; margin-bottom: 8px; }
   section.uc p { margin: 4px 0 2px; line-height: 1.3; }
   section.uc ul { margin: 2px 0 6px; }
-  section.uc li { line-height: 1.28; margin: 1px 0; }
+  section.uc li { line-height: 1.3; margin: 1px 0; }
   section.uc .lbl { color: #6ee7b7; font-weight: 700; }
   section.goals table { font-size: 14px; margin-top: 6px; }
   section.goals th, section.goals td { padding: 3px 8px; line-height: 1.2; }
@@ -52,30 +52,27 @@ style: |
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
-# Spolubyt
+# Spolubyt.cz
 
-### UI specifikace
 
-**Autor:** Rafael Prokop
 **Předmět:** Interakční design
 **Datum:** 28. 11. 2026
 
 ---
 
-<!-- _class: lead -->
-
 # Obsah
 
-1. Motivace
-2. Business požadavky
-3. Prohlášení o produktu
-4. Limitace
-5. Persony
-6. Analýza úkolů
-7. Uživatelské cíle
-8. Případy užití
-9. Wireframe
-10. Grafický návrh
+| # | Téma |
+|---|---|
+| 1 | Motivace |
+| 2 | Business požadavky |
+| 3 | Prohlášení o produktu |
+| 4 | Limitace |
+| 5 | Persony |
+| 6 | Analýza úkolů |
+| 7 | Uživatelské cíle |
+| 8 | Případy užití |
+| 10 | Grafický návrh |
 
 ---
 
@@ -569,45 +566,7 @@ Dashboard ──┬─> Výdaje ──┬─> Detail (Modal) ──> Konfirmace
 
 ---
 
-# 10. Wireframe — Základní rozložení
-
-- **Boční navigace:** Přehled, Výdaje, Vyrovnání, Energie, Košík, Úklid, Nastavení + verze.
-- **Horní lišta:** název, byt, modul, stav synchronizace, přepnutí uživatele, nový výdaj.
-- **Hlavní obsah:** tabulky, formuláře, grafy, karty, seznamy.
-- **Stav synchronizace:** LocalStorage; verze prototypu v bočním panelu.
-- **Modální okna:** výdaje, platby, úpravy — bez opuštění obrazovky.
-
----
-
-# 10. Wireframe — Obrazovky
-
-| Modul | Klíčové prvky |
-|---|---|
-| **DASH** | Souhrnné karty, dluhy, poslední výdaje, energie, oznámení |
-| **EXPENSES** | Filtry, hledání, tabulka, CSV export |
-| **EXP_DETAIL** | 2 panelový modal: info + náhled účtenky |
-| **EXP_ADD** | Formulář: údaje, doklad, rozdělení, souhrn |
-| **SETTLEMENT** | Role badge, 3 karty, matice závazků, akce |
-| **ENERGY** | 4 karty měřidel, graf, predikce, historie |
-| **CART** | Tabulka položek, +/- množství, převod do výdajů |
-| **CLEANING** | Týdny, 4 karty směn, rotační matice, pravidla |
-| **SETTINGS** | Kmenové údaje, klíče, pokoje, členové, reset |
-
----
-
-# 10. Wireframe — Informační hierarchie
-
-Princip napříč obrazovkami:
-
-- **Nejdůležitější:** finance, dluhy, termíny, primární akce.
-- **Důležité:** matice, filtry, grafy, historie.
-- **Doplňující:** audit, synchronizace, rotační matice, reset.
-
-**Cíl:** uživatel hned vidí, co je zaplaceno, kdo dluží a co řešit.
-
----
-
-# 11. Grafický návrh — Paleta
+# 10. Grafický návrh — Paleta
 
 | Prvek | Barva |
 |---|---|
@@ -623,7 +582,7 @@ Princip napříč obrazovkami:
 
 ---
 
-# 11. Grafický návrh — Typografie a komponenty
+# 10. Grafický návrh — Typografie a komponenty
 
 - **Font:** Plus Jakarta Sans (`font-sans`), **mono:** JetBrains Mono (částky, IBAN, VS).
 - **Nadpisy:** `font-extrabold`, `tracking-tight`, bez uppercase.
@@ -635,20 +594,54 @@ Princip napříč obrazovkami:
 
 ---
 
-# 11. Grafický návrh — Dashboard
+# 10. Grafický návrh — Dashboard
 
-<img src="Images/Screenshot.png" width="640" />
+<img src="Images/dashboard.png" width="1100" />
+
+---
+
+# 10. Grafický návrh — Výdaje a platby
+
+<img src="Images/vydaje-a-platby.png" width="1100" />
+
+---
+
+# 10. Grafický návrh — Vyrovnání
+
+<img src="Images/vyrovnani.png" width="1100" />
+
+---
+
+# 10. Grafický návrh — Energie
+
+<img src="Images/energie.png" width="1100" />
+
+---
+
+# 10. Grafický návrh — Nákupní košík
+
+<img src="Images/nakupni-kosik.png" width="1100" />
+
+---
+
+# 10. Grafický návrh — Úklidové směny
+
+<img src="Images/uklidove-smeny.png" width="1100" />
+
+---
+
+# 10. Grafický návrh — Nastavení
+
+<img src="Images/nastaveni.png" width="1100" />
 
 ---
 
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
-# Děkuji
+# Děkujeme
 
-### Spolubyt — UI specifikace
-
-`Tauri · Vue 3 · Tailwind CSS`
+### Team Spolubyt.cz
 
 ---
 
@@ -657,6 +650,6 @@ Princip napříč obrazovkami:
 
 # Testování use case
 
-Tým otestoval projekt při průchodu jednotlivých use case.
+Cizí tým otestoval projekt při průchodu jednotlivých use case.
 
 **Nenašel žádný problém.**

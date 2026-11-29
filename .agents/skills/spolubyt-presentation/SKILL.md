@@ -29,9 +29,9 @@ Run from `spolubyt-docs/presentation`:
 
 ```bash
 export CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-marp spolubyt-ui-specifikace-slides.md --pdf  -o spolubyt-ui-specifikace-slides.pdf
-marp spolubyt-ui-specifikace-slides.md --pptx -o spolubyt-ui-specifikace-slides.pptx
-marp spolubyt-ui-specifikace-slides.md --html -o spolubyt-ui-specifikace-slides.html
+marp spolubyt-ui-specifikace-slides.md --pdf  -o spolubyt-ui-specifikace-slides.pdf  --allow-local-files
+marp spolubyt-ui-specifikace-slides.md --pptx -o spolubyt-ui-specifikace-slides.pptx --allow-local-files
+marp spolubyt-ui-specifikace-slides.md --html -o spolubyt-ui-specifikace-slides.html --allow-local-files
 ```
 
 Verify page count after build:
