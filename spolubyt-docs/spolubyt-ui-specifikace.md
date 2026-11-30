@@ -309,6 +309,57 @@ Z těchto tří person vyplývá, že aplikace Spolubyt musí být navržená p�
 
 Nejdůležitější je tedy najít rovnováhu mezi množstvím dostupných funkcí a jednoduchostí ovládání. Hlavní uživatel potřebuje podrobné informace a možnosti nastavení, zatímco běžný spolubydlící chce hlavně rychle zjistit, kolik má zaplatit, a vyřešit to bez zbytečného zdržování.
 
+### 6.5 User stories
+
+Z potřeb person A a B vychází osm user stories ve formátu **Jako** [role] **chci** [co], **abych** [přínos]. Dohromady pokrývají všech 12 uživatelských cílů (UG1–UG12).
+
+| ID | User story | Akceptační kritéria | Cíl |
+|---|---|---|---|
+| **US1** | Jako hlavní nájemce chci zadat výměru každého pokoje v m², abych nájem a energie dělil spravedlivě podle velikosti pokojů. | Plocha musí být kladné číslo. Po uložení se podíly přepočítají a jejich součet je 100 %. | UG1 |
+| **US2** | Jako hlavní nájemce chci jedním kliknutím poslat upomínku spolubydlícímu, který nezaplatil včas, abych ho nemusel upomínat osobně. | Tlačítko je jen u plateb po splatnosti. Upomínka obsahuje částku, termín a QR. Uloží se datum a čas odeslání. | UG7 |
+| **US3** | Jako spolubydlící chci hned po otevření aplikace vidět, kolik a komu dlužím, abych nemusela nic počítat. | Dashboard ukazuje můj dluh a dny do splatnosti. Stav je barevně odlišen (zelená, oranžová, červená). | UG5 |
+| **US4** | Jako spolubydlící chci zaplatit svůj podíl naskenováním QR kódu v bankovní aplikaci, abych nemusela přepisovat číslo účtu a VS. | SPAYD QR obsahuje účet, částku, VS a zprávu. Každý údaj jde zkopírovat zvlášť. Správce platbu potvrdí a dluh zmizí. | UG6, UG8 |
+| **US5** | Jako spolubydlící chci přidat položku do společného nákupního seznamu a po nákupu ji převést do výdajů, abych ji nemusel zadávat dvakrát. | Množství musí být větší než 0 a cena aspoň 0. Koupená položka má čas nákupu. Převod otevře předvyplněný formulář výdaje. | UG11 |
+| **US6** | Jako spolubydlící chci požádat jiného člena o výměnu úklidové směny, abych ji nemusel domlouvat ve skupinovém chatu. | Žádost může druhý člen schválit nebo zamítnout. Schválení upraví rozpis a uloží se do historie. Potvrdit lze jen vlastní směnu. | UG12 |
+| **US7** | Jako hlavní nájemce chci zapsat odečet měřidla a vidět odhad přeplatku nebo nedoplatku, abych nebyl překvapený při ročním vyúčtování. | Formulář nabídne předchozí stav. Nižší hodnotu nejde uložit. Při riziku nedoplatku se zobrazí upozornění s odhadovanou částkou. | UG9, UG10 |
+| **US8** | Jako spolubydlící chci k výdaji přiložit fotku účtenky a později ji najít podle filtrů, abych mohl doklad kdykoli ukázat. | Příloha PDF, JPG nebo PNG. Výdaje jdou filtrovat podle měsíce, kategorie, plátce a stavu. Doklad jde zvětšit a stáhnout. | UG2, UG3, UG4 |
+
+### 6.6 Heuristická evaluace aplikace Splitwise
+
+Pro ověření, že Spolubyt řeší skutečné problémy, byla provedena heuristická evaluace konkurenční aplikace **Splitwise** (bezplatná verze, splitwise.com). Hodnocení vychází z 10 Nielsenových heuristik, závažnost je uvedena na stupnici 0 až 4 (0 není problém, 1 kosmetický, 2 menší, 3 velký, 4 katastrofa).
+
+| # | Heuristika | Zjištění | Závažnost |
+|---|---|---|---|
+| **H1** | Viditelnost stavu systému | Zdarma jen 4 nové výdaje denně. O limitu se uživatel dozví, až když na něj narazí. Při přidání výdaje běží asi 10 s odpočet bez vysvětlení. | 3 |
+| **H2** | Shoda se skutečným světem | Simplify debts přepočítá dluhy tak, že člověk dluží někomu, s kým žádný výdaj nesdílel. Pro běžného uživatele matoucí. | 2 |
+| **H3** | Kontrola a svoboda uživatele | Skupina nemá správce, kdokoli upraví nebo smaže jakýkoli výdaj. Hlavní nájemce, který za platby ručí, nemá nad daty kontrolu. | 3 |
+| **H4** | Konzistence a standardy | Vyrovnání přes Splitwise Pay, Venmo nebo PayPal jen v USA. V ČR jde platbu jen ručně zapsat, chybí český standard QR plateb (SPAYD). | 3 |
+| **H5** | Prevence chyb | Bez rolí nic nebrání omylem smazanému nebo přepsanému výdaji jiného člena. Podíly musí uživatel spočítat sám. | 3 |
+| **H6** | Rozpoznání místo vybavování | Vyhledávání v historii výdajů je jen v placené verzi Pro. Uživatel si musí pamatovat, kdy výdaj zadal, a procházet seznam ručně. | 3 |
+| **H7** | Flexibilita a efektivita | Chybí dělení podle velikosti pokoje (m²). Hromadné zadání účtenek jednou za měsíc blokuje denní limit. Nahrání a skenování účtenek je v Pro. | 3 |
+| **H8** | Estetika a minimalismus | Reklamy a opakované výzvy k přechodu na Pro odvádějí pozornost od hlavního úkolu. | 2 |
+| **H9** | Pomoc při nápravě chyb | Hláška o dosaženém limitu nabízí jen počkat do dalšího dne nebo zaplatit. Uživatel nemá jak problém vyřešit sám. | 2 |
+| **H10** | Nápověda a dokumentace | Nápověda je na webu mimo aplikaci, chybí průvodce nastavením společné domácnosti. | 1 |
+
+Největší problémy představují denní limit výdajů, chybějící role ve skupině a placené vyhledávání. Při spolubydlení, kde se účtenky zadávají najednou, vadí tyto nedostatky nejvíc.
+
+### 6.7 Nalezené problémy a řešení ve Spolubytu
+
+Následující tabulka propojuje zjištěné problémy z heuristické evaluace s konkrétním řešením v aplikaci Spolubyt.
+
+| Problém ve Splitwise | Heuristika | Řešení ve Spolubytu | Funkce, cíl |
+|---|:---:|---|---|
+| Denní limit 4 výdajů a 10 s čekání | H1, H7, H9 | Bez limitu, výdaj se uloží hned a toast potvrdí uložení | F1, UG2 |
+| Skupina bez správce, kdokoli smaže cizí výdaj | H3, H5 | Role správce a člena, mazání jen s oprávněním a přes potvrzovací dialog | UG1, UG4, UG8 |
+| Vyrovnání jen přes US služby, v ČR ruční zápis | H4 | SPAYD QR pro české banky, kopírování účtu, IBAN a VS, potvrzení správcem | F2, UG6, UG8 |
+| Vyhledávání v historii jen v Pro | H6 | Filtry podle měsíce, kategorie, plátce a stavu, řazení zdarma | UG3 |
+| Chybí dělení podle m², podíly se počítají ručně | H5, H7 | Dělení rovným dílem nebo podle plochy, automatický přepočet a kontrola součtu | F1, UG1, UG2 |
+| Nahrání účtenek jen v Pro | H7 | Příloha PDF, JPG nebo PNG ke každému výdaji, náhled a stažení | F5, UG4 |
+| Simplify debts mate, kdo komu dluží | H2 | Matice vzájemných závazků a barevné stavy plateb | UG5 |
+| Reklamy a výzvy k placené verzi | H8 | Čisté rozhraní bez reklam, dashboard jako výchozí obrazovka | UG5 |
+
+Navíc oproti Splitwise nabízí Spolubyt odečty měřidel a predikci nedoplatku (F4), společný nákupní seznam (F6) a rozpis úklidu s výměnou směn (F7).
+
 ## 7. Analýza úkolů (Task Analysis)
 
 ### 7.1 Seznam úkolů (Task List)
